@@ -52,7 +52,7 @@ export default function Image() {
           }}
         >
           <span>{profile.role}</span>
-          <span>jhundaverey.vercel.app</span>
+          <span>{profile.location}</span>
         </div>
       </div>
     ),
